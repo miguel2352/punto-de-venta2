@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Punto de Venta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Punto de Venta</h2>
+        <p>Bienvenido, <span id="username"></span></p>
+        <button id="logout">Cerrar Sesión</button>
+
+        <div id="pos-container">
+            <h3>Productos</h3>
+            <div id="products"></div>
+
+            <h3>Carrito</h3>
+            <div id="cart"></div>
+
+            <p>Total: <span id="total">0</span></p>
+            <button id="checkout">Pagar</button>
+        </div>
+    </div>
+    <script src="puntodeventa.js"></script>
+</body>
+</html>
